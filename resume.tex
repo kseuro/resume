@@ -18,10 +18,10 @@
 % CONFIGURATIONS
 %-------------------------------------------------------------------------------
 % A4 paper size by default, use 'letterpaper' for US letter
-\documentclass[11pt, a4paper]{awesome-cv}
+\documentclass[11pt, letterpaper]{awesome-cv}
 
 % Configure page margins with geometry
-\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.0cm}
 
 % Specify the location of the included fonts
 \fontdir[fonts/]
@@ -43,6 +43,11 @@
 
 % If you would like to change the social information separator from a pipe (|) to something else
 \renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+% Tighter vertical spacing to fit one Letter page
+\renewcommand{\acvHeaderAfterSocialSkip}{3mm}
+\renewcommand{\acvSectionTopSkip}{1mm}
+\renewcommand{\acvSectionContentTopSkip}{1.5mm}
 
 
 %-------------------------------------------------------------------------------
@@ -83,20 +88,15 @@
 % Give optional argument to change alignment(C: center, L: left, R: right)
 \makecvheader[C]
 
-% Print the footer with 3 arguments(<left>, <center>, <right>)
-% Leave any of these blank if they are not needed
-\makecvfooter
-  {Kai Stewart}
-  {Résumé}
-  {\thepage}
+\pagestyle{empty}
 
 
 %-------------------------------------------------------------------------------
 %	CV/RESUME CONTENT
 %-------------------------------------------------------------------------------
 \input{resume/summary.tex}
-\input{resume/skills.tex}
 \input{resume/experience.tex}
+\input{resume/skills.tex}
 \input{resume/education.tex}
 \input{resume/certifications.tex}
 % \input{resume/extracurricular.tex}
