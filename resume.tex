@@ -15,7 +15,11 @@
 \renewcommand{\acvSectionTopSkip}{1mm}
 \renewcommand{\acvSectionContentTopSkip}{1.5mm}
 
+% Plain black section headings, without the colored first letters
+\renewcommand*{\sectionstyle}[1]{{\fontsize{16pt}{1em}\bodyfont\bfseries\color{black} #1}}
+
 \name{Kai}{Stewart}
+\position{Machine Learning Research Scientist}
 \email{kai.w.stewart@gmail.com}
 \linkedin{kaiwstewart}
 
@@ -26,8 +30,8 @@
 
 \input{resume/summary.tex}
 \input{resume/experience.tex}
+\input{resume/publications.tex}
 \input{resume/skills.tex}
 \input{resume/education.tex}
-\input{resume/certifications.tex}
 
 \end{document}
